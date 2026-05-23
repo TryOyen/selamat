@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Tetris Mini Game</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="gameboy">
+    <div class="screen">
+        <h1>Tetris 🎮</h1>
+        <canvas id="tetris" width="240" height="400"></canvas>
+
+            <div class="score-box">
+                Score : <span id="score">0</span>
+            </div>
+
+            <div class="mobile-controls">
+                <button onclick="moveLeft()">⬅️</button>
+                <button onclick="rotatePiece()">🔄</button>
+                <button onclick="moveRight()">➡️</button>
+                <button onclick="moveDown()" class="down-btn">⬇️</button>
+            </div>
+
+        <a href="home.html">
+            <button class="back-btn">BACK</button>
+        </a>
+    </div>
+</div>
+
+<script src="tetris.js"></script>
+</body>
+</html>

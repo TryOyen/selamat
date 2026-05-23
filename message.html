@@ -1,0 +1,47 @@
+<!DOCTYPE html><html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Message</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="gameboy">
+    <div class="screen">
+        <h1>Message 💌</h1>
+
+        <div class="message-box">
+            <p id="typing-text"></p>
+        </div>
+
+        <a href="home.html">
+            <button class="back-btn">BACK</button>
+        </a>
+    </div>
+</div>
+
+<script>
+
+const text =
+`Selamat ulang tahunnnn❤️ 
+Semoga selalu diberi kemudahan, kebahagiaan, kesehatan, rezeki yang berlimpah dan selalu dipertemukan dengan orang baik serta segala keinginanmu dapat tercapai.
+Terima kasih karena kamu sudah hadir dan menjadi orang yang spesial dalam setiap hariku✨`;
+let index = 0;
+
+function typeText(){
+
+  if(index < text.length){
+    document.getElementById("typing-text").innerHTML += text.charAt(index);
+    index++;
+    setTimeout(typeText, 45);
+  }
+
+}
+
+typeText();
+
+</script>
+
+</body>
+</html>                                                                                     
